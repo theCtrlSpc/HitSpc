@@ -2,7 +2,7 @@
 
 All our apps in one place. Pick one, and HitSpc downloads it, installs it and keeps it up to date.
 
-![HitSpc with a card for every app](hitspc.png)
+
 
 **[Download HitSpc for Windows](https://github.com/theCtrlSpc/hitspc/releases/latest/download/HitSpc.exe)**
 
